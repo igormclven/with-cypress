@@ -7,10 +7,15 @@
 
 # testing
 /coverage
+/cypress/screenshots
+/cypress/videos
+/cypress/downloads
 
 # next.js
 /.next/
 /out/
+next-env.d.ts
+*.tsbuildinfo
 
 # production
 /build

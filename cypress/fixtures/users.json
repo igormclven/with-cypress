@@ -1,0 +1,16 @@
+[
+  {
+    "id": "u-ana",
+    "name": "Ana Torres",
+    "email": "ana@faro.dev",
+    "password": "faro1234",
+    "role": "Producto"
+  },
+  {
+    "id": "u-luis",
+    "name": "Luis Gómez",
+    "email": "luis@faro.dev",
+    "password": "faro1234",
+    "role": "Ingeniería"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "tasks": [
+    {
+      "id": "f-1",
+      "title": "Tarea vencida del fixture",
+      "description": "Debía entregarse hace tres días",
+      "status": "pendiente",
+      "priority": "alta",
+      "dueDate": "2026-06-12",
+      "createdAt": "2026-06-01T09:00:00.000Z",
+      "updatedAt": "2026-06-01T09:00:00.000Z",
+      "createdBy": "u-ana"
+    },
+    {
+      "id": "f-2",
+      "title": "Tarea para hoy",
+      "description": "Vence el mismo día del reloj congelado",
+      "status": "en-curso",
+      "priority": "media",
+      "dueDate": "2026-06-15",
+      "createdAt": "2026-06-02T09:00:00.000Z",
+      "updatedAt": "2026-06-02T09:00:00.000Z",
+      "createdBy": "u-ana"
+    },
+    {
+      "id": "f-3",
+      "title": "Tarea para mañana",
+      "description": "Vence un día después",
+      "status": "pendiente",
+      "priority": "baja",
+      "dueDate": "2026-06-16",
+      "createdAt": "2026-06-03T09:00:00.000Z",
+      "updatedAt": "2026-06-03T09:00:00.000Z",
+      "createdBy": "u-luis"
+    },
+    {
+      "id": "f-4",
+      "title": "Tarea de la próxima semana",
+      "description": "Vence dentro de siete días",
+      "status": "pendiente",
+      "priority": "media",
+      "dueDate": "2026-06-22",
+      "createdAt": "2026-06-04T09:00:00.000Z",
+      "updatedAt": "2026-06-04T09:00:00.000Z",
+      "createdBy": "u-luis"
+    },
+    {
+      "id": "f-5",
+      "title": "Tarea sin fecha",
+      "description": "Ya está completada y no tiene vencimiento",
+      "status": "completada",
+      "priority": "baja",
+      "dueDate": null,
+      "createdAt": "2026-06-05T09:00:00.000Z",
+      "updatedAt": "2026-06-05T09:00:00.000Z",
+      "createdBy": "u-ana"
+    }
+  ],
+  "stats": {
+    "total": 5,
+    "pendiente": 3,
+    "enCurso": 1,
+    "completada": 1,
+    "vencidas": 1
+  }
+}
